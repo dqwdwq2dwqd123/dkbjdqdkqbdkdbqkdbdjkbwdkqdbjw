@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Birthday Card 🤍</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="wrap">
+    <header class="top">
+      <div class="badge">For Maria 🤍</div>
+      <h1>Birthday Card 🤍</h1>
+      <p class="sub">Tap the card to open it 🤍</p>
+    </header>
+
+    <section class="stage">
+      <!-- floating hearts -->
+      <div class="hearts" aria-hidden="true"></div>
+
+      <!-- card -->
+      <button class="card" id="card" type="button" aria-label="Open birthday card">
+        <div class="card-shadow"></div>
+
+        <div class="card-face card-front">
+          <div class="front-inner">
+            <div class="stamp">🤍</div>
+            <h2>Happy Birthday</h2>
+            <p class="front-note">Open me, pretty girl 🤍</p>
+
+            <div class="ribbon">
+              <span>to Maria 🤍</span>
+            </div>
+
+            <div class="tap">Tap to open 🤍</div>
+          </div>
+        </div>
+
+        <div class="card-face card-inside">
+          <div class="inside-inner">
+            <h2>HAPPY BIRTHDAY DARLINGG 🤍</h2>
+            <p>
+              HEY BEAUTIFULLL 🤍<br><br>
+              Darling you've made it to the big 2 ZERROO, YOUVE OFFICIALLY HIT UNC STATUS POOP, I can't wait to make every single birthday together super duper mega special poop, this is just the start of our journey darling, and we HAVE SOOO MANY MORE BIRTHDAYS TO COMEE WHICH I CANT WAIT FORR.<br>
+              I HOPE YOU HAVE AN AMAZING DAY DARLINGGG.<br><br>
+              IM GONNA MAKE IT SO SO SO PERFECTT 🤍
+            </p>
+
+            <div class="gift-row">
+              <button class="mini-btn" id="revealBtn" type="button">Press for a surprise 🤍</button>
+              <button class="mini-btn ghost" id="closeBtn" type="button">Close card 🤍</button>
+            </div>
+
+            <div class="secret hidden" id="secret">
+              🎂 Surprise message 🤍<br><br>
+              You’re my favourite person Maria. You always have been and always will be 🤍
+            </div>
+
+            <div class="sig">
+              — Zakria 🤍
+            </div>
+          </div>
+        </div>
+      </button>
+    </section>
+
+    <footer class="foot">
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
